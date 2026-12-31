@@ -1,0 +1,11 @@
+node_modules/
+benchmarks/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.silent.mp4
+ANIMATOR_INSTRUCTIONS.md
+local-*
+.env
+.DS_Store

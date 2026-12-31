@@ -1,0 +1,16 @@
+{
+  "name": "grokbot-render-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, open-source, hardware-adaptive parallel animation rendering pipeline (PixiJS, HyperFrames, Mediabunny, FFmpeg, GitHub Actions)",
+  "scripts": {
+    "render": "node src/render.mjs",
+    "bench": "node src/benchmark.mjs"
+  },
+  "dependencies": {
+    "mediabunny": "^1.0.0",
+    "pixi.js": "^8.0.0",
+    "playwright-core": "^1.50.0"
+  }
+}
