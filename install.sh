@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install all 28 video-studio-skills into an agent skills directory and set up the shared kit.
+# Install all 29 video-studio-skills into an agent skills directory and set up the shared kit.
 #
 # Usage:
 #   bash install.sh                              # Symlink into ~/.gemini/skills and run kit/setup.sh
@@ -37,7 +37,7 @@ done
 mkdir -p "$TARGET"
 PARENT_DIR="$(cd "$TARGET/.." && pwd)"
 
-echo "==> Installing 28 animation & audio AI skills into $TARGET (mode: $MODE)"
+echo "==> Installing 29 animation, story & audio AI skills into $TARGET (mode: $MODE)"
 for skill_dir in "$REPO"/skills/*/; do
   name="$(basename "$skill_dir")"
   dest="$TARGET/$name"
@@ -69,4 +69,4 @@ if [ "$SKIP_SETUP" -eq 0 ]; then
   fi
 fi
 
-echo "==> Done! All 28 skills are installed in $TARGET"
+echo "==> Done! All 29 skills are installed in $TARGET"

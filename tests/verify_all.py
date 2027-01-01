@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""End-to-end verification suite for all 28 video-studio skills.
+"""End-to-end verification suite for all 29 video-studio skills.
 
 Checks:
-1. Skill metadata (SKILL.md YAML frontmatter, name match, description) for all 28 skills
+1. Skill metadata (SKILL.md YAML frontmatter, name match, description) for all 29 skills
 2. Python, JS, and Bash syntax across all scripts and engines
 3. Live Playwright rendering of PNG snapshots for all 13 build.py skills (GSAP + Three.js/WebGL)
 4. Full MP4 video render + ffprobe verification on representative 2D (GSAP) and 3D (Three.js) skills
@@ -36,6 +36,7 @@ EXPECTED_SKILLS = [
     "cartoon-3d-short",
     "dan-koe",
     "dialogue-studio",
+    "fried",
     "graph",
     "kurzgesagt",
     "last-town-reel",
@@ -104,7 +105,7 @@ def run_cmd(cmd: list[str], cwd: Path, env: dict[str, str] | None = None) -> sub
 
 
 def verify_metadata() -> None:
-    print("==> [1/7] Verifying SKILL.md metadata for all 28 skills...")
+    print("==> [1/7] Verifying SKILL.md metadata for all 29 skills...")
     found = sorted(p.name for p in SKILLS_DIR.iterdir() if p.is_dir())
     if found != sorted(EXPECTED_SKILLS):
         fail(f"Skill list mismatch. Expected {sorted(EXPECTED_SKILLS)}, got {found}")
@@ -442,7 +443,7 @@ def main() -> None:
             verify_story_engines(out_root)
             verify_remaining_skills()
             verify_audio_voice_skills(out_root)
-    print("\nALL 28 ANIMATION, CAMPAIGN & AUDIO AI SKILLS PASSED VERIFICATION!")
+    print("\nALL 29 ANIMATION, CAMPAIGN & AUDIO AI SKILLS PASSED VERIFICATION!")
 
 
 if __name__ == "__main__":
