@@ -1,6 +1,6 @@
 # Video Studio (`video-studio`)
 
-A **unified, CPU-first, zero-GPU optimized** video production monorepo combining **28 deduplicated animation, explainer video, campaign/story, free open-source audio/voice AI, and 3D upgrade skills**, a shared multi-core rendering kit (`kit/`), and the parallel Chrome + FFmpeg render pipeline (`render-pipeline/`).
+A **unified, CPU-first, zero-GPU optimized** video production monorepo combining **29 deduplicated animation, explainer video, campaign/story, free open-source audio/voice AI, and 3D upgrade skills**, a shared multi-core rendering kit (`kit/`), and the parallel Chrome + FFmpeg render pipeline (`render-pipeline/`).
 
 > Consolidated from `video-studio-skills`, `video-studio-skills-cpu`, `grokbot-render-pipeline`, and all custom Antigravity skills — deduplicated to keep the latest CPU-optimized engines and skill instructions.
 
@@ -10,11 +10,11 @@ A **unified, CPU-first, zero-GPU optimized** video production monorepo combining
 
 | Path | Description |
 |---|---|
-| `skills/` | **28 unique skills** (visual animation styles, campaign/reel builders, story structure, 10-pass 3D upgrade, and 5 open-source audio/voice AI skills). |
+| `skills/` | **29 unique skills** (visual animation styles, campaign/reel builders, story structure, 10-pass 3D upgrade, and 5 open-source audio/voice AI skills). |
 | `kit/` | Shared CPU-optimized Three.js + GSAP + Playwright multi-core rendering kit, `cpu_upgrade.js`, and ASR word alignment (`words.py`). |
 | `render-pipeline/` | Standalone free open-source parallel Chrome + FFmpeg rendering pipeline (local CLI + GitHub Actions matrix in `.github/workflows/render-video.yml`). |
 | `tests/` | End-to-end verification suite (`verify_all.py`) covering metadata, syntax, live rendering, and audio/video mastering. |
-| `install.sh` | One-command installer to symlink or copy all 28 skills into `~/.gemini/skills` or `~/.claude/skills` and set up `kit/`. |
+| `install.sh` | One-command installer to symlink or copy all 29 skills into `~/.gemini/skills` or `~/.claude/skills` and set up `kit/`. |
 
 ---
 
@@ -37,13 +37,13 @@ A **unified, CPU-first, zero-GPU optimized** video production monorepo combining
 - **Python** 3.9+ (`python3`)
 - **FFmpeg** (`ffmpeg` and `ffprobe` on `PATH`)
 
-### Install All 28 Skills
+### Install All 29 Skills
 
 ```bash
 git clone https://github.com/esdiaz027-hash/video-studio.git
 cd video-studio
 
-# 1. Install all 28 skills into Antigravity (~/.gemini/skills) + shared rendering kit:
+# 1. Install all 29 skills into Antigravity (~/.gemini/skills) + shared rendering kit:
 bash install.sh
 
 # Or install for Claude Code (~/.claude/skills):
@@ -72,7 +72,7 @@ See [`render-pipeline/README.md`](render-pipeline/README.md) for full CLI option
 
 ---
 
-## Skill Catalog (28 Skills)
+## Skill Catalog (29 Skills)
 
 ### Master Orchestrator (1 Skill)
 | Skill | Description |
@@ -94,12 +94,13 @@ See [`render-pipeline/README.md`](render-pipeline/README.md) for full CLI option
 - **Retro & Game-World 3D:** [`minecraft`](skills/minecraft/SKILL.md), [`roblox`](skills/roblox/SKILL.md), [`low-poly`](skills/low-poly/SKILL.md), [`ps2`](skills/ps2/SKILL.md), [`sims`](skills/sims/SKILL.md)
 - **Visual Upgrade Pipeline:** [`upgrade`](skills/upgrade/SKILL.md)
 
-### Serialized Reel Campaigns & Short-Form Storytelling (5 Skills)
+### Serialized Reel Campaigns & Short-Form Storytelling (6 Skills)
 - [`last-town-reel`](skills/last-town-reel/SKILL.md) — 9:16 isometric survival-town builder reels with Three.js compounds, HUD pills, vote cards, and word-synced captions.
 - [`survival-war-2d-stick`](skills/survival-war-2d-stick/SKILL.md) — 30-Day Survival War (YouTube vs Instagram vs TikTok) fluid 2D Canvas stick-figure campaign simulator.
 - [`survival-war-3d-stick`](skills/survival-war-3d-stick/SKILL.md) — 30-Day Survival War Three Factions 3D Three.js stick-figure campaign simulator.
 - [`survival-war-cartoon-3d`](skills/survival-war-cartoon-3d/SKILL.md) — 30-Day Survival War in the inked 2D-on-3D `cartoon-3d-short` visual style.
 - [`modern-story-arc`](skills/modern-story-arc/SKILL.md) — Short-form social feed scripting framework (hooks, mini-peaks, re-hooking, retention).
+- [`fried`](skills/fried/SKILL.md) — Viral second-person deadpan comedy story scripts (`@nicosfried` TikTok/Reels/Shorts style: outcome-first hooks, "fried logic" escalations, double-down/loop closers, and share-trigger captions).
 
 ---
 
@@ -109,7 +110,7 @@ See [`render-pipeline/README.md`](render-pipeline/README.md) for full CLI option
 python3 tests/verify_all.py
 ```
 
-Validates all **28 skills** end-to-end on CPU: YAML metadata, Python/JS/Bash syntax, live Playwright rendering of all 13 `build.py` skills, full 1080×1920 H.264 MP4 renders (`dan-koe`, `minecraft`), `stick-figure` & `zach-d-films` engines, and live audio synthesis + mastering + MP4 muxing.
+Validates all **29 skills** end-to-end on CPU: YAML metadata, Python/JS/Bash syntax, live Playwright rendering of all 13 `build.py` skills, full 1080×1920 H.264 MP4 renders (`dan-koe`, `minecraft`), `stick-figure` & `zach-d-films` engines, and live audio synthesis + mastering + MP4 muxing.
 
 ---
 

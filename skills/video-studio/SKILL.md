@@ -1,10 +1,10 @@
 ---
 name: video-studio
-description: All-in-one CPU-optimized video creation, animation, campaign reel, free open-source audio/voice AI, and 10-pass 3D visual upgrade studio combining 27 sub-skills (cartoon-3d-short, zach-d-films, stick-figure, vox, kurzgesagt, anthropic, breakdown, map-route, graph, dan-koe, minimalistic-graphics, minecraft, roblox, low-poly, ps2, sims, last-town-reel, survival-war-2d-stick, survival-war-3d-stick, survival-war-cartoon-3d, modern-story-arc, upgrade, voice-studio, dialogue-studio, sfx-foley, music-score, and audio-master). Includes turbo 15->30fps SIMD rendering, FFmpeg SIMD cinematic bloom/grade, CPU-engineered /upgrade (kit/cpu_upgrade.js), and zero-GPU voice/audio AI. Use when the user runs /video-studio or asks to create, edit, voice, score, combine, or upgrade any animated short, reel, explainer, motion graphic, or 3D video.
+description: All-in-one CPU-optimized video creation, animation, campaign reel, free open-source audio/voice AI, and 10-pass 3D visual upgrade studio combining 28 sub-skills (cartoon-3d-short, zach-d-films, stick-figure, vox, kurzgesagt, anthropic, breakdown, map-route, graph, dan-koe, minimalistic-graphics, minecraft, roblox, low-poly, ps2, sims, last-town-reel, survival-war-2d-stick, survival-war-3d-stick, survival-war-cartoon-3d, modern-story-arc, fried, upgrade, voice-studio, dialogue-studio, sfx-foley, music-score, and audio-master). Includes turbo 15->30fps SIMD rendering, FFmpeg SIMD cinematic bloom/grade, CPU-engineered /upgrade (kit/cpu_upgrade.js), and zero-GPU voice/audio AI. Use when the user runs /video-studio or asks to create, edit, voice, score, combine, or upgrade any animated short, reel, explainer, motion graphic, or 3D video.
 ---
 # Video Studio — Unified CPU-Optimized Video, Animation & Audio AI Skill
 
-This master skill unifies all 27 animation, campaign reel, storytelling, open-source audio/voice AI, and 10-pass 3D upgrade sub-skills into a single fast, zero-GPU-friendly workflow.
+This master skill unifies all 28 animation, campaign reel, storytelling, open-source audio/voice AI, and 10-pass 3D upgrade sub-skills into a single fast, zero-GPU-friendly workflow.
 
 ## Default Narrator Voice (Saved User Preference)
 - **Always use Qwen3-TTS `Ryan`** (`Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` on CPU, `1.7B-CustomVoice` on GPU; `speaker="Ryan"`, `language="English"`) via `voice-studio` (`--engine qwen3 --mode custom --voice Ryan --language English`) for video narration unless the user asks for another voice.
@@ -19,7 +19,7 @@ This master skill unifies all 27 animation, campaign reel, storytelling, open-so
 
 ---
 
-## Complete Skill Catalog (27 Sub-Skills)
+## Complete Skill Catalog (28 Sub-Skills)
 
 ### 1. Story & Explainer Shorts (Voiceover + Full Scenes)
 | Command / Mode | Skill Name | Best For |
@@ -71,6 +71,7 @@ This master skill unifies all 27 animation, campaign reel, storytelling, open-so
 | `survival-war-3d-stick` | `survival-war-3d-stick` | 30-Day Survival War Three Factions Three.js 3D stick-figure campaign simulator with visible gear/base unlocks and weekly mini-bosses. |
 | `survival-war-cartoon-3d` | `survival-war-cartoon-3d` | 30-Day Survival War in the inked 2D-on-3D `cartoon-3d-short` style with bean-head soldiers, tanks, forts, and top VS pill bar. |
 | `modern-story-arc` | `modern-story-arc` | Short-form social feed scripting framework (hooks, mini-peaks, re-hooking, cutting slow intros). |
+| `fried` | `fried` | Viral second-person deadpan comedy story scripts in the `@nicosfried` TikTok/Reels/Shorts style (outcome-first hooks, "fried logic" escalations, double-down/loop closers, and DM share-trigger captions). |
 
 ---
 
